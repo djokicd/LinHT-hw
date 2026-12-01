@@ -1,6 +1,8 @@
-# MCM-iMX93 pinout — LinHT Rev D
+# MCM-iMX93 pinout — LinHT Rev C
 
-The SoM connections are the same on Rev C (tag `revC`) and Rev D.
+This is the MCM-iMX93 pin map of Rev C (tag `revC`) and of Rev D before the
+SoM change. The current design uses the Luckfox Core3506: see
+[core3506-pinout.md](core3506-pinout.md).
 
 Carrier connections checked against the current KiCad netlist. `NC` means no
 carrier circuit is connected, even when a signal label or alternative pin function

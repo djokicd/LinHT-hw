@@ -9,6 +9,22 @@ Current `main`; board date 2026-12-01. Work in progress.
 
 ### Changed
 
+- SoM changed from CompuLab MCM-iMX93 to Luckfox Core3506 (Core35060808,
+  RK3506B, 512 MB DDR3L, 8 GB eMMC); pin map in `core3506-pinout.md`.
+  The module sits on a new 4-layer mezzanine adapter (`core3506-adapter/`)
+  that plugs into four Molex SlimStack receptacles J18-J21 (1.00 mm stack).
+  The routing from J18-J21 to the rest of the board is not done yet.
+- Board extended by 7.6 mm at the bottom edge (y 150.0 -> 157.6) to make room for
+  J20/J21.
+- SIDE_BTN and ON/OFF moved to 1.8 V module pins (82, 97); the PMU must only
+  drive them LOW or Hi-Z.
+- Added a BSS138 inverter (Q7, R71) so PMU `USB_BOOT` pulls RK3506 SARADC_IN0
+  low for MASKROM; the volume pot moved to SARADC_IN1.
+- Added an RV-3028-C7 I2C RTC (U15, R72, R73, C25) on +3.3VP to replace the
+  SoM's VCC_RTC backup domain.
+- TLV320AIC3100 IOVDD (pin 2), R54 and C78 moved from 1.8 V to +3V3 to match
+  the 3.3 V I2S, I2C and MCLK levels.
+- Removed the SD2 test points TP17-TP22.
 - C67 in the PA output network changed from 3 pF to 4.7 pF
   (GJM1555C1H4R7BB01D) to move the match towards the 70 cm band.
 - Ground islands under the charger switch nodes to reduce the charger noise.

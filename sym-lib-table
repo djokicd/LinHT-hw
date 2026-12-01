@@ -3,6 +3,7 @@
   (lib (name "SX1255")(type "KiCad")(uri "${KIPRJMOD}/parts/SX1255IWLTRT.kicad_sym")(options "")(descr ""))
   (lib (name "TAC511x")(type "KiCad")(uri "${KIPRJMOD}/parts/TAC5112IRGER.kicad_sym")(options "")(descr ""))
   (lib (name "BGS12P2L6")(type "KiCad")(uri "${KIPRJMOD}/parts/BGS12P2L6.kicad_sym")(options "")(descr ""))
+  (lib (name "Core3506")(type "KiCad")(uri "${KIPRJMOD}/parts/Core3506.kicad_sym")(options "")(descr "Luckfox Core3506 SoM"))
   (lib (name "MCM-iMX93-SOM")(type "KiCad")(uri "${KIPRJMOD}/parts/MCM-iMX93-SOM.kicad_sym")(options "")(descr ""))
   (lib (name "WM8960")(type "KiCad")(uri "${KIPRJMOD}/parts/WM8960.kicad_sym")(options "")(descr ""))
   (lib (name "parts")(type "KiCad")(uri "${KIPRJMOD}/parts/parts.kicad_sym")(options "")(descr ""))
